@@ -4,7 +4,7 @@
   "version": "2.2.1",
   "description": "My coverted web app",
   "icon": {
-    "enabled": false,
+    "enabled": true,
     "path": "www/icon.png"
   },
   "splash": {
